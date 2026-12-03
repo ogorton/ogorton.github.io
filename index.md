@@ -28,15 +28,15 @@ Jump to:\
 
 
 Ph.D. Computational Science, 2024\
-["Shell Model Methods, Statistical Nuclear Reactions, and Beta-delayed
-Neutron Emission"](https://escholarship.org/uc/item/3ns8f1r8)\
 *University of California, Irvine*\
 *San Diego State University [joint doctoral program](https://computationalscience.uci.edu/)*\
+[Shell Model Methods, Statistical Nuclear Reactions, and Beta-delayed
+Neutron Emission](https://escholarship.org/uc/item/3ns8f1r8) | [arXiv:2612:02698](https://doi.org/10.48550/arXiv.2612.02698)\
 
 M.S. Physics, 2018\
-["Efficient Modeling of Nuclei Through Coupling of Proton and Neutron
-Wavefunctions"](https://csu-sdsu.primo.exlibrisgroup.com/permalink/01CALS_SDL/r45sar/alma991023475280402917)\
 *San Diego State University*\
+[Efficient Modeling of Nuclei Through Coupling of Proton and Neutron
+Wavefunctions](https://csu-sdsu.primo.exlibrisgroup.com/permalink/01CALS_SDL/r45sar/alma991023475280402917)\
 
 B.A. Physics, 2016\
 *University of California, Berkeley*
@@ -49,9 +49,7 @@ Postdoctoral Research Staff, 2024 -- present\
 Nuclear Data and Theory Group, Lawrence Livermore National Laboratory (LLNL)
 
 [Weapon Physics and Design ACT Scholar](https://www.llnl.gov/news/labs-act-awards-focus-collaborative-university-research), 2022 -- 2024\
-Nuclear Data and Theory Group, LLNL\
-New predictive capability for reaction and decay properties of fission
-fragments
+Nuclear Data and Theory Group, LLNL
 
 Glenn T. Seaborg Institute (GTSI) Graduate Intern, Summer 2021\
 Nuclear Data and Theory Group, LLNL
@@ -61,8 +59,7 @@ High Energy Density Physics Graduate Intern, Summer 2018, 2019, and
 Nuclear Data and Theory Group, LLNL
 
 Graduate Teaching Associate, 2016 -- 2020\
-Department of Physics, San Diego State University
-
+Department of Physics, San Diego State University\
 - Co-authored the department [manual for Physics 182A/195L laboratory
       courses](https://docs.google.com/document/d/1pejqikoYhlaIMhSzBzUzrnh2hDrC_q-bEcJCeflpX7w/edit?usp=sharing)
 
