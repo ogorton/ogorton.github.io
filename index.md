@@ -36,7 +36,7 @@ Neutron Emission](https://escholarship.org/uc/item/3ns8f1r8) | [arXiv:2612:02698
 M.S. Physics, 2018\
 *San Diego State University*\
 [Efficient Modeling of Nuclei Through Coupling of Proton and Neutron
-Wavefunctions](https://csu-sdsu.primo.exlibrisgroup.com/permalink/01CALS_SDL/r45sar/alma991023475280402917)\
+Wavefunctions](https://csu-sdsu.primo.exlibrisgroup.com/permalink/01CALS_SDL/r45sar/alma991023475280402917) | [arXiv:2612:03223](https://doi.org/10.48550/arXiv.2612.03223)\
 
 B.A. Physics, 2016\
 *University of California, Berkeley*
