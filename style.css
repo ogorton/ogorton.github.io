@@ -1,11 +1,11 @@
 body {
   margin: auto;
   padding: 8ch;
-  max-width: 85ch;
+  max-width: 60ch;
   font-size: large;
   line-height: 1.2;
   color: #121212;
-  background-color: #FFFFFF;
+  background-color: #F8F9FA;
   text-rendering: optimizeLegibility;
   font-kerning: normal;
 }
@@ -28,7 +28,7 @@ h2 {
 #decoration {
  float:center;
  margin:0em 0em 0em 0em;
- max-width: 45em;
+ max-width: 60ch;
 }
 #chart {
  float:center;
