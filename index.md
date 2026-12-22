@@ -30,12 +30,14 @@ Ph.D. Computational Science, 2024\
 *University of California, Irvine*\
 *San Diego State University [joint doctoral program](https://computationalscience.uci.edu/)*\
 Dissertation: [*Shell Model Methods, Statistical Nuclear Reactions, and Beta-delayed
-Neutron Emission*](https://escholarship.org/uc/item/3ns8f1r8) | [arXiv:2612:02698](https://doi.org/10.48550/arXiv.2612.02698)\
+Neutron Emission*](https://escholarship.org/uc/item/3ns8f1r8) |
+[arXiv:2612:02698](https://doi.org/10.48550/arXiv.2612.02698)
 
 M.S. Physics, 2018\
 *San Diego State University*\
 Thesis: [*Efficient Modeling of Nuclei Through Coupling of Proton and Neutron
-Wavefunctions*](https://csu-sdsu.primo.exlibrisgroup.com/permalink/01CALS_SDL/r45sar/alma991023475280402917) | [arXiv:2612:04418](https://doi.org/10.48550/arXiv.2612.04418)\
+Wavefunctions*](https://csu-sdsu.primo.exlibrisgroup.com/permalink/01CALS_SDL/r45sar/alma991023475280402917) |
+[arXiv:2612:04418](https://doi.org/10.48550/arXiv.2612.04418)
 
 B.A. Physics, 2016\
 *University of California, Berkeley*
@@ -78,52 +80,54 @@ courses](https://docs.google.com/document/d/1pejqikoYhlaIMhSzBzUzrnh2hDrC_q-bEcJ
 [Radiative strength functions from the energy-localized Brink-Axel
 hypothesis](https://doi.org/10.1103/kg6r-t5d1)\
 O. Gorton, K. Kravvaris, J. Escher, C. Johnson\
-[[Editor's Suggestion]](https://journals.aps.org/prc/issues/113/4) -- *Physical Review C 113, 044327 (2026)* |
+[[Editor's Suggestion]](https://journals.aps.org/prc/issues/113/4) -- *Physical
+Review C 113, 044327 (2026)* \
 [arXiv:2601.12225](https://arxiv.org/abs/2601.12225)
 
 [Constraining capture cross sections using proton inelastic scattering as a
 surrogate reaction](https://doi.org/10.1016/j.physletb.2026.140433)\
 A. Thapa, J. Escher, E. Chimanski, O. Gorton, M. Dupuis, E.J. In, S. Ota, S.
 Peru, W. Younes\
-*Physics Letters B 876, 140322 (2026)* | 
+*Physics Letters B 876, 140322 (2026)* \
 [arXiv:2511.03071](https://arxiv.org/abs/2511.03071)
 
 [Correlated and uncorrelated Monte Carlo neutron capture rate variations in
 weak r-process simulations](https://doi.org/10.1103/32jv-8965)\
 A. Kedia, J. Berryman, J. Garcia, J. Escher, O. Gorton, E. Holmbeck, 
 G. McLaughlin, C. Pruitt, A. Sieverding, R. Surman\
-[[Editor's Suggestion]](https://journals.aps.org/prc/issues/114/3) -- *Physical Review C 114, 035805 (2026)* |
+[[Editor's Suggestion]](https://journals.aps.org/prc/issues/114/3) -- *Physical
+Review C 114, 035805 (2026)* \
 [arXiv:2602.12428](https://arxiv.org/abs/2602.12428)
 
 [Towards shell model interactions with credible uncertainties](https://doi.org/10.1103/fzxv-4q1r)\
-O. C. Gorton and K. Kravvaris\
-*Physical Review C 112, 014302 (2025)* |
+O. Gorton and K. Kravvaris\
+*Physical Review C 112, 014302 (2025)* \
 [arXiv:2503.11889](https://arxiv.org/abs/2503.11889)
 
 [Weak entanglement approximation for nuclear
 structure](https://journals.aps.org/prc/abstract/10.1103/PhysRevC.110.034305)\
-O. C. Gorton and C. W. Johnson\
-*Physical Review C 110, 034305 (2024)* \| 
+O. Gorton and C. W. Johnson\
+*Physical Review C 110, 034305 (2024)* \
 [arXiv:2406.10120](https://arxiv.org/abs/2406.10120)
 
 [Proton-neutron entanglement in the nuclear shell
 model](https://doi.org/10.1088/1361-6471/acbece)\
-C. W. Johnson and O. C. Gorton\
+C. W. Johnson and O. Gorton\
 *Journal of Physics G: Nuclear and Particle Physics 50 (4)
-045110 (2023)* \|
+045110 (2023)* \
 [arXiv:2210.14338](http://arxiv.org/abs/2210.14338)
 
 [dmscatter: A fast program for WIMP-nucleus
 scattering](https://doi.org/10.1016/j.cpc.2022.108597)\
 O. Gorton, C. Johnson, C. Jiao, J. Nikoleyczik\
-*Computer Physics Communications 284, 108597 (2023)* \|
+*Computer Physics Communications 284, 108597 (2023)* \
 [arXiv:2209.09187](https://arxiv.org/abs/2209.09187)
 
 [Cross sections for neutron-induced reactions from surrogate data:
 Reexamining the Weisskopf-Ewing approximation for (n,n') and (n,2n)
 reactions](https://doi.org/10.1103/PhysRevC.107.044612)\
-O. C. Gorton and J. E. Escher\
-*Physical Review C: Nuclear Physics 107 (4), 044612 (2023)* \|
+O. Gorton and J. E. Escher\
+*Physical Review C: Nuclear Physics 107 (4), 044612 (2023)* \
 [arXiv:2102.03452](https://arxiv.org/abs/2102.03452)
 
 [Measurements of proton capture in the A=100-110 mass region:
@@ -139,17 +143,18 @@ O. Olivas-Gomez, A. Simon, O. Gorton, J. E. Escher et al. \
 
 From credible shell model interactions to neutron-capture uncertainties\
 O. Gorton and K. Kravvaris\
-*Submitted to European Physical Journal, Web of Conferences (2026)* |
+*Submitted to European Physical Journal, Web of Conferences (2026)* \
 [arXiv:2604:09935](https://doi.org/10.48550/arXiv.2604.09935)
 
 [A weak entanglement approximation for nuclear structure: a progress report](https://doi.org/10.1016/j.jspc.2025.100061)\
 C. Johnson and O. Gorton\
-*Journal of Subatomic Particles and Cosmology, 100061 (2025)* | [arXiv:2504.00273](https://doi.org/10.48550/arXiv.2504.00273)
+*Journal of Subatomic Particles and Cosmology, 100061 (2025)* \
+[arXiv:2504.00273](https://doi.org/10.48550/arXiv.2504.00273)
 
 [Correcting for neutron width fluctuations in Hauser-Feshbach gamma
 branching ratios](https://doi.org/10.1051/epjconf/202532202004)\
 O. Gorton and J. Escher\
-*EPJ Web of Conferences 322, 02004 (2025)* \|
+*EPJ Web of Conferences 322, 02004 (2025)* \
 [arXiv:2410.01074](https://arxiv.org/abs/2410.01074)
 
 [Extending the Dispersive Optical Model to Beta-unstable Systems](https://doi.org/10.1051/epjconf/202532205001)\
@@ -158,13 +163,13 @@ C. Pruitt, S. S. Perrotta, J. Escher, O. Gorton\
 
 [Towards next-generation optical potentials for nuclear reactions and structure calculations](https://doi.org/10.1016/j.nuclphysa.2025.123037)\
 S. S. Perrotta, C. Priutt, O. Gorton, and J. Escher\
-*Nuclear Physics A 1057, 123037 (2025)* \|
+*Nuclear Physics A 1057, 123037 (2025)* \
 [arXiv:2410.19269](https://arxiv.org/abs/2410.19269)
 
 [A Problem in the Statistical Description of Beta-Delayed Neutron
 Emission](https://doi.org/10.1051/epjconf/202328403013)\
 O. Gorton, C. Johnson, and J. Escher\
-*EPJ Web of Conferences 284, 03013 (2023)* \|
+*EPJ Web of Conferences 284, 03013 (2023)* \
 [arXiv:2210.05904](https://arxiv.org/abs/2210.05904)
 
 [Improving nuclear data evaluations with predictive reaction theory
@@ -173,14 +178,14 @@ measurements](https://doi.org/10.1051/epjconf/202328403012)\
 J. Escher, K. Bergstrom, E. Chimanski, O. Gorton, E. J. In, M.
 Kruse, S. Peru, C. Pruitt, R. Rahman, E. Shinkle, A. Thapa, W.
 Younes\
-*EPJ Web of Conferences 284, 03012 (2023)* \|
+*EPJ Web of Conferences 284, 03012 (2023)* \
 [arXiv:2304:10034](https://doi.org/10.48550/arXiv.2304.10034)
 
 [Neutron capture cross sections from surrogate reaction data and
 theory: connecting the pieces with a Markov-Chain Monte Carlo
 approach](https://doi.org/10.1007/978-3-030-58082-7_28)\
 O. Gorton and J. E. Escher\
-*Springer Proceedings in Physics, vol 254, pages 229-231 (2021)* \|
+*Springer Proceedings in Physics, vol 254, pages 229-231 (2021)* \
 [arXiv:1905:03055](https://arxiv.org/abs/1905.03055)
 
 
