@@ -1,31 +1,30 @@
-# Oliver Gorton
+# Oliver C. Gorton
 
 
-Postdoctoral Research Staff\
-Nuclear Data and Theory Group\
-Lawrence Livermore National Laboratory
+Physicist at Lawrence Livermore National Laboratory
 
-I develop theory and codes to improve our understanding of nuclear physics as it
-relates to astrophysics and nuclear technologies, two fields which test our
-understanding of matter in neutron-rich environments.
+I develop theory and codes to improve our understanding of astrophysics and
+nuclear technologies, two fields which test our knowledge of matter in
+neutron-rich environments.
 
-[Github](https://github.com/ogorton) \
+
+ORC ID: [0000-0003-3643-9640](https://orcid.org/0000-0003-3643-9640)\
 [Google Scholar](https://scholar.google.com/citations?user=jaCfxjgAAAAJ&hl=en&oi=ao) \
-ORC ID: [0000-0003-3643-9640](https://orcid.org/0000-0003-3643-9640)
+[Github](https://github.com/ogorton) \
 
-[Shell model dimensions](nuclearchart.html)
+[Shell model dimensions](nuclearchart.html)\
+[Pictures from the mountains](stanislaus.html)
 
 Jump to:\
 [Research](#research)\
 [Education](#education)\
 [Experience](#experience)\
-[Codes](#codes)\
 [Publications](#publications)\
 [Presentations](#presentations)\
+[Codes](#codes)\
 
 
 ## Education
-
 
 Ph.D. Computational Science, 2024\
 *University of California, Irvine*\
@@ -45,10 +44,14 @@ B.A. Physics, 2016\
 ## Experience
 
 
-Postdoctoral Research Staff, 2024 -- present\
-Nuclear Data and Theory Group, Lawrence Livermore National Laboratory (LLNL)
+Physicist, 2027 -- present\
+Lawrence Livermore National Laboratory (LLNL)
 
-[Weapon Physics and Design ACT Scholar](https://www.llnl.gov/news/labs-act-awards-focus-collaborative-university-research), 2022 -- 2024\
+Postdoctoral Research Staff, 2024 -- 2026\
+Nuclear Data and Theory Group, LLNL
+
+[Weapon Physics and Design ACT
+Scholar](https://www.llnl.gov/news/labs-act-awards-focus-collaborative-university-research), 2022 -- 2024\
 Nuclear Data and Theory Group, LLNL
 
 Glenn T. Seaborg Institute (GTSI) Graduate Intern, Summer 2021\
@@ -62,26 +65,6 @@ Graduate Teaching Associate, 2016 -- 2020\
 Department of Physics, San Diego State University\
 *Co-authored the department [manual for Physics 182A/195L laboratory
 courses](https://docs.google.com/document/d/1pejqikoYhlaIMhSzBzUzrnh2hDrC_q-bEcJCeflpX7w/edit?usp=sharing)*
-
-[back to top](#oliver-gorton)
-
-## Codes 
-
-
-I am the primary developer of these codes:
-
-**COMMCAS** *Python* [LLNL-TR-2011377] [Not yet public]\
-Uncertainty quantification and statistical inference framework for nuclear
-physics models
-
-**PANASh** *Fortran* [[Publication]](https://doi.org/10.1103/PhysRevC.110.034305) [Not yet public]\
-Shell model code with advanced basis-reduction scheme to compute nuclear wave functions
-
-**dmscatter** *Fortran and Python* [[Publication]](https://doi.org/10.1016/j.cpc.2022.108597) [[Repository]](https://github.com/ogorton/dmfortfactor)\
-A fast Fortran code for WIMP-nucleus form factors and differential event rate spectra. Modern Fortran with Python interface. OpenMP parallel.
-
-**Wigner** *Fortran* [Repository](https://github.com/ogorton/wigner)\
-A library of functions for computing vector-coupling coefficients, written in modern Fortran.
 
 [back to top](#oliver-gorton)
 
@@ -239,6 +222,11 @@ LLNL-MI-2003179 (Internal report avilable upon request)
 ### Invited talks
 
 
+[Nuclear theory for astrophysics
+and nuclear technologies](https://ogorton.github.io/talks/gorton_T2.pdf)\
+T-2 Seminar at Los Alamos National Laboratory (Los Alamos, New Mexico, October
+2026)
+
 [Statistical properties from the shell model and reduced-order fitting 
 schemes](https://ogorton.github.io/talks/gorton_fribta2026.pdf)\
 FRIB-TA Topical Program: Statistical Nuclear Properties in the AI/ML Era: 
@@ -382,4 +370,22 @@ September 2018)
 [back to top](#oliver-gorton)
 
 
-[Pictures](stanislaus.html)
+## Codes 
+
+
+I am the primary developer of these codes:
+
+**COMMCAS** *Python* [LLNL-TR-2011377] [Not yet public]\
+Uncertainty quantification and statistical inference framework for nuclear
+physics models
+
+**PANASh** *Fortran* [[Publication]](https://doi.org/10.1103/PhysRevC.110.034305) [Not yet public]\
+Shell model code with advanced basis-reduction scheme to compute nuclear wave functions
+
+**dmscatter** *Fortran and Python* [[Publication]](https://doi.org/10.1016/j.cpc.2022.108597) [[Repository]](https://github.com/ogorton/dmfortfactor)\
+A fast Fortran code for WIMP-nucleus form factors and differential event rate spectra. Modern Fortran with Python interface. OpenMP parallel.
+
+**Wigner** *Fortran* [Repository](https://github.com/ogorton/wigner)\
+A library of functions for computing vector-coupling coefficients, written in modern Fortran.
+
+[back to top](#oliver-gorton)
