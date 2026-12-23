@@ -6,14 +6,6 @@ Nuclear Physicist at Lawrence Livermore National Laboratory
 I use theoretical nuclear physics to model the behavior of matter in
 neutron-rich environments. 
 
-When free neutrons collide with matter, the number of protons and neutrons at
-the center of each atom becomes critically important.  To predict which nuclear
-reactions might occur and how quickly -- or whether the number of free neutrons
-will dwindle or multiply over time -- one must calculate not only the energy of
-each possible reaction, but also the quantum properties of each atomic nucleus
-whose momentary existence could influence the exponential growth of one reaction
-chain over another.
-
 During my graduate studies and postdoctoral appointment at Lawrence Livermore
 National Laboratory, I developed models and codes to advance our understanding
 of nuclear structure and reactions. I focused on problems that affect supernova,
