@@ -8,6 +8,7 @@ body {
   background-color: #F8F9FA;
   text-rendering: optimizeLegibility;
   font-kerning: normal;
+  text-align: justify;
 }
 h1 {
     border-bottom: 2px solid black;

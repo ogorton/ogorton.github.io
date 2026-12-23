@@ -1,11 +1,24 @@
 # Oliver C. Gorton
 
 
-Physicist at Lawrence Livermore National Laboratory
+Nuclear Physicist at Lawrence Livermore National Laboratory
 
-I develop theory and codes to improve our understanding of astrophysics and
-nuclear technologies, two fields which test our knowledge of matter in
-neutron-rich environments.
+I use theoretical nuclear physics to model the behavior of matter in
+neutron-rich environments. 
+
+When free neutrons collide with matter, the number of protons and
+neutrons in the center of each atom becomes critically important.  To predict
+which nuclear reactions might occur and how quickly -- or whether the number of
+free neutrons will dwindle or multiply over time -- one must calculate not only
+the energy of each possible reaction, but also the quantum properties of each
+atomic nucleus whose momentary existence could influence the exponential growth
+of one reaction chain over another.
+
+During my graduate studies and postdoctoral appointment at Lawrence Livermore
+National Laboratory, I developed models and codes to advance our understanding
+of nuclear reactions that take place in stellar interiors, neutron star mergers,
+and the National Ignition Facility. Now I apply my skills to solving problems of
+national security.
 
 
 ORC ID: [0000-0003-3643-9640](https://orcid.org/0000-0003-3643-9640)\
