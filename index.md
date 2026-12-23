@@ -16,9 +16,9 @@ of one reaction chain over another.
 
 During my graduate studies and postdoctoral appointment at Lawrence Livermore
 National Laboratory, I developed models and codes to advance our understanding
-of nuclear reactions. I focused on problems that effect stellar interiors,
-neutron star mergers, and the National Ignition Facility. Now as a staff member,
-I apply my skills to solving problems of national security.
+of nuclear reactions. I focused on problems that affect supernova, neutron star
+mergers, and the National Ignition Facility. Now as a staff member, I apply my
+skills to solving problems of national security.
 
 
 ORC ID: [0000-0003-3643-9640](https://orcid.org/0000-0003-3643-9640)\
